@@ -45,4 +45,5 @@ Webová aplikace s využítím javascript frameworku (React/Vue.js)
 * Zobrazení dat ze senzorů
 * Upozornění (notifikace) na události, např. senzor úniku vody zaznamenal vodu
 
-
+== Schema
+image::https://github.com/tomastrejdl/smart-home-platform/blob/master/BP%20-%20schema.png[Schema]
