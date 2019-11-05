@@ -1,0 +1,48 @@
+= Smart home platforma (by Tomáš Trejdl)
+
+Platforma pro chytrou domácnost, zaměření na jednoduchou konfiguraci koncových zařízení/senzorů.
+Platforma poskytne GUI přístupné v lokální síti přes web, přímočaré workflow, které provede uživatele konfigurací, bez nutnosti číst manuál.
+
+== Architektura
+
+Důraz na jednoduchou konfiguraci a uživatelskou přívětivost
+
+* Raspberry Pi - hub
+* Arduino (ESP 8266) - periferie
+* Webové rozhraní optimalizované pro mobilní zařízení i desktop
+* Komunikace přes Wi-Fi (HTTP, MQTT)
+
+=== Raspberry
+
+Linux (Raspbian)
+
+* Node.js (JavaScript/TypeScript) - RESTful API
+* MongoDB - ukládání dat ze senzorů, včetně historie
+* Webový server
+* (Homebridge - propojení s Apple HomeKit pro hlasové ovládání pomocí Siri)
+
+=== Arduino
+
+Vývojová deska založená na čipu ESP8266 s Wi-Fi
+
+* programování v Arduino IDE/jazyk C
+* komunikace s Raspberry hubem přes HTTPS (popřípadě MQTT)
+* periferie:
+** ovládání světel (rozsvítit, zhasnout, nastavit jas)
+** (Chytrá zásuvka - pro "hloupá" zařízení (zapnout, vypnout))
+* senzory:
+** Teploměr
+** (Senzor úniku vody)
+** (Senzor zavření dveří)
+
+=== Web
+
+Webová aplikace s využítím javascript frameworku (React/Vue.js)
+
+* Responzivní a uživatelsky přívětivý design (mobil i desktop)
+* Konfigurace Arduin
+* Ovládání periferií
+* Zobrazení dat ze senzorů
+* Upozornění (notifikace) na události, např. senzor úniku vody zaznamenal vodu
+
+
