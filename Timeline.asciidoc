@@ -1,0 +1,11 @@
+- Průzkum vhodného mikrokontroléru => ESP8266 Wifi mikrokontolér
+- Rozhodnutí postavit platformu na ESP8266 a Raspbery Pi
+- Průzkum komunikačních protokolů => MQTT
+- Nákup prvního ESP8266 a senzorů
+- Testování Homebridge na Raspberry
+- Vytvoření vlastího pluginu pro Homebridge na ovládání LED světel přes ESP
+- Vývoj programu v Arduino IDE, pro ovládání periferií na ESP8266 přes Wifi a MQTT
+- Vývoj základního Node.js serveru
+- Propojení Node serveru s HomeKit a Google Assistant (pomocí Homebridge)
+- Testování OTA updatu firmwaru
+- Sestavení prvního prototypu chytrého stmívatelného dálkově ovládaného LED pásku (Wemos D1 mini)
