@@ -1,0 +1,5 @@
+= Decentralised home
+
+I don't want to make yet another smart home platform, so the user would have to setup yet another hub and download yet another app. I'd like my devices on the same local Wifi to communicate between themselves without the need for a smartphone in between. Nor do I want my smart switch to turn on my light through some companies' cloud service (that could also track me).
+
+I imagine a decentralised system and communication protocol, that would allow the user to setup new devices using any compatible app, and have the devices do their job without the need for a central hub.
