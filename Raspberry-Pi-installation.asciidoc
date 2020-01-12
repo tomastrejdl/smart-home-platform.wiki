@@ -1,0 +1,23 @@
+= Raspberry Pi installation
+
+* Download Raspbian Lite image https://www.raspberrypi.org/downloads/raspbian/
+* Flash SD card using balenaEtcher
+* Create wpa_supplicant.conf file in the root directory on the SD card
+
+.wpa_supplicant.conf
+```
+country=<country_code>
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+
+network={
+    ssid="<SSID>"
+    psk="<password>"
+}
+```
+
+* Create an empty file called *ssh* to enable ssh
+  ** `touch ssh`
+
+* insert SD cart to Raspberry Pi and connect power
+
